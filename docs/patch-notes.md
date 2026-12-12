@@ -3,3 +3,4 @@
 - patch 8 — halo magma — julia stats cli
 - patch 9 — halo magma — julia stats cli
 - patch 10 — halo magma — julia stats cli
+- patch 11 — halo magma — julia stats cli
