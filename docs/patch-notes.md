@@ -29,3 +29,4 @@
 - patch 34 — halo magma — julia stats cli
 - patch 35 — halo magma — julia stats cli
 - patch 36 — halo magma — julia stats cli
+- patch 37 — halo magma — julia stats cli
