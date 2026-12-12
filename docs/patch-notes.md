@@ -1,2 +1,3 @@
 # patch notes
 - patch 7 — halo magma — julia stats cli
+- patch 8 — halo magma — julia stats cli
